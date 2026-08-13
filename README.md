@@ -38,9 +38,6 @@ Em seguida, levei esses dados para o Power BI, onde desenvolvi um dashboard anal
 Com base nesses insights, estruturamos um plano de ação focado nos três setores que mais impactavam o indicador, incluindo treinamentos voltados para qualidade, rendimento e eficiência operacional.
 Como resultado, conseguimos melhorar o indicador de R$ -300 para R$ 120 por tonelada, representando uma melhoria de R$ 420 por tonelada, ou cerca de 140% de evolução no indicador.
 
-**Descrição:** .
-
-
 ---
 
 ## 🛠️ Ferramentas e Tecnologias
