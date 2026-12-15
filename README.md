@@ -39,6 +39,19 @@ Com base nesses insights, estruturamos um plano de ação focado nos três setor
 Como resultado, conseguimos melhorar o indicador de R$ -300 para R$ 120 por tonelada, representando uma melhoria de R$ 420 por tonelada, ou cerca de 140% de evolução no indicador.
 
 ---
+📂 **Projetos** 
+
+### 📊 Detecção de Fraudes
+
+**Status:** ✅ Finalizado  
+**Tecnologias:** SQL (GoogleBigQuery), Power BI
+
+**Descrição:** Projeto de análise de dados desenvolvido com o objetivo de identificar padrões de comportamento fraudulento em uma base de 150 mil transações, avaliando fatores de risco, exposição financeira e desempenho de um modelo de score de fraude existente.
+
+Utilizando SQL, realizei consultas analíticas, segmentações e cruzamentos de dados para identificar os principais fatores associados às fraudes, transformando os resultados em recomendações estratégicas para otimizar processos de prevenção e reduzir perdas financeiras.
+
+Projeto: https://github.com/luanaugustovsilva-hub/case_fraude
+---
 
 ## 🛠️ Ferramentas e Tecnologias
 
