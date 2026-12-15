@@ -11,7 +11,7 @@
 
 ## 🖥️ Olá! Seja bem-vindo ao meu perfil no GitHub!
 
-Me chamo Luan Augusto, **Analista de Dados e BI (Business Intelligence)**, focado em transformar dados em **dashboards, indicadores e insights** para apoiar decisões estratégicas.  
+Me chamo Luan Augusto, **Analista de Dados e BI (Business Intelligence)** e estudante de **Ciência de Dados**, focado em transformar dados em **dashboards, indicadores e insights** para apoiar decisões estratégicas.  
 Este perfil reúne meus projetos, estudos aplicados e análises desenvolvidas em SQL, Excel, Python e Power BI, com foco em **visualização e análise de dados para negócio**.
 
 ---
